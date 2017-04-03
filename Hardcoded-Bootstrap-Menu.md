@@ -1,4 +1,4 @@
-# Inspiration from
+# Inspired by
 
 * [Bootstrap Menu Builder](http://bootstrapdesigntools.com/tools/bootstrap-menu-builder/)
 
