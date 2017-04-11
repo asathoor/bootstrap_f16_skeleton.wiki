@@ -22,6 +22,8 @@ If you open a page or post via the Dashboard, you'll be able to copy the link fo
 
 # The HTML
 
+The basic markup is found in [menu.php](https://github.com/asathoor/bootstrap_f16_skeleton/blob/multimusen/menu.php).
+
 The code below demonstrates the principles of the hardcoded menu. Note that Bootstrap's glyphicons are used too.
 
 ```
