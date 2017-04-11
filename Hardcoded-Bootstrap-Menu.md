@@ -8,7 +8,7 @@ But you could hardcode the menu. There are pros and cons:
 * Pro: The menu is designed and styled exactly as you fancy.
 * Con: You (or your costumer) can't edit the menu via the Dashboard.
 
-It is possible to have say a hardcoded top menu and then to add one or several sidemenus. Such menus may be placed whereever you want it in the design.
+It is possible to have say a hardcoded top menu and then to add one or several sidemenus. Such menus may be placed whereever you want it in the design. You (and the enduser) is able to edit such menus via the Dashboard.
 
 # Build the menu
 
