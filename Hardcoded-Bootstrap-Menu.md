@@ -1,3 +1,5 @@
+*The [top menu](https://github.com/asathoor/bootstrap_f16_skeleton/blob/multimusen/menu.php) is hardcoded. If you know your HTML and CSS it's a workaround, since the WordPress and the Bootstrap menu classes are different.*
+
 # Why use a hardcoded menu?
 
 WordPress has fine tools for menus, but they will not work out of the box. Some developers may prefer to add the menu via a plugin, or by the [wp-navwalker](https://github.com/wp-bootstrap/wp-bootstrap-navwalker), or perhaps by the odd plugin.
