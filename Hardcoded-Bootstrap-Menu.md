@@ -1,6 +1,21 @@
-# Inspired by
+# Why use a hardcoded menu?
+
+WordPress has fine tools for menus, but they will not work out of the box. Some developers may prefer to add the menu via a plugin, or by the [wp-navwalker](https://github.com/wp-bootstrap/wp-bootstrap-navwalker), or perhaps by the odd plugin.
+
+But you could hardcode the menu. There are pros and cons:
+
+* Pro: You'll get a standard Bootstrap menu.
+* Con: You can't edit the menu via the Dashboard.
+
+It is possible to have say a hardcoded top menu and then to add one or several sidemenus. Such menus may be placed whereever you want it in the design.
+
+# Build the menu
+
+The code for the menu was build by this creative tool:
 
 * [Bootstrap Menu Builder](http://bootstrapdesigntools.com/tools/bootstrap-menu-builder/)
+
+If you open a page or post via the Dashboard, you'll be able to copy the link for a page. You can use such a link in the Bootstrap menu.
 
 # The Menu
 
