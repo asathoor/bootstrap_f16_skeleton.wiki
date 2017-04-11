@@ -1,4 +1,4 @@
-*The [top menu](https://github.com/asathoor/bootstrap_f16_skeleton/blob/multimusen/menu.php) is hardcoded. If you know your HTML and CSS it's a workaround, since the WordPress and the Bootstrap menu classes are different.*
+**The [top menu](https://github.com/asathoor/bootstrap_f16_skeleton/blob/multimusen/menu.php) is hardcoded. If you know your HTML and CSS it's a workaround, since the WordPress and the Bootstrap menu classes are different.**
 
 # Why use a hardcoded menu?
 
