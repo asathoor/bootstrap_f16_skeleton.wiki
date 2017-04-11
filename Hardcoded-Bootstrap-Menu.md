@@ -18,7 +18,7 @@ The code for the menu was build by this creative tool:
 
 If you open a page or post via the Dashboard, you'll be able to copy the link for a page. You can use such a link in the Bootstrap menu.
 
-# The Menu
+# The HTML
 
 The code below demonstrates the principles of the hardcoded menu. Note that Bootstrap's glyphicons are used too.
 
