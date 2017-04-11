@@ -19,7 +19,7 @@ If you open a page or post via the Dashboard, you'll be able to copy the link fo
 
 # The Menu
 
-The links and dropdowns are hardcoded. 
+The code below demonstrates the principles of the hardcoded menu. Note that Bootstrap's glyphicons are used too.
 
 ```
 <!-- Hardcoded bootstrap menu, @url: http://bootstrapdesigntools.com/tools/bootstrap-menu-builder/## -->
