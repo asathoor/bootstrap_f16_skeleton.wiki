@@ -77,7 +77,7 @@ The code below demonstrates the principles of the hardcoded menu. Note that Boot
 
 # The CSS
 
-The CSS is copied from the Bootstrap Menu Builder.
+The CSS is copied from the Bootstrap Menu Builder mentioned above. You can integrate the CSS in `style.css` or as a separate stylesheet. 
 
 ```
 #custom-bootstrap-menu.navbar-default .navbar-brand {
